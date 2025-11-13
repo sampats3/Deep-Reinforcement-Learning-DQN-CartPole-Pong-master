@@ -1,0 +1,6 @@
+torch
+gym
+numpy
+matplotlib
+opencv-python
+tqdm
